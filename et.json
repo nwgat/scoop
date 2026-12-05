@@ -1,0 +1,29 @@
+{
+    "version": "7.1.1",
+    "description": "Re-Connectable secure remote shell",
+    "homepage": "https://mistertea.github.io/EternalTerminal/",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MisterTea/EternalTerminal/releases/download/et-v7.1.1/EternalTerminal-7.1.1-windows-x64.zip",
+            "hash": "574b51879e283c17a951e6ec65a9526db6eed6e35ef227f43b28fb960a7a5d8c"
+        }
+    },
+    "bin": [
+        [
+            "et.exe",
+            "et"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/MisterTea/EternalTerminal",
+        "regex": "tag/et-v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/MisterTea/EternalTerminal/releases/download/et-v$version/EternalTerminal-$version-windows-x64.zip"
+            }
+        }
+    }
+}
